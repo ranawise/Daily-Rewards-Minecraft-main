@@ -1,0 +1,17 @@
+com\dailyrewardsplus\gui\GUIManager$RewardsHolder.class
+com\dailyrewardsplus\data\PlayerData.class
+com\dailyrewardsplus\data\PlayerDataManager.class
+com\dailyrewardsplus\listener\PlayerJoinListener.class
+com\dailyrewardsplus\data\YamlPlayerDataManager$1.class
+com\dailyrewardsplus\data\YamlPlayerDataManager.class
+com\dailyrewardsplus\gui\GUIManager.class
+com\dailyrewardsplus\reward\RewardManager$ClaimResult.class
+com\dailyrewardsplus\util\PlaceholderHook.class
+com\dailyrewardsplus\reward\RewardManager.class
+com\dailyrewardsplus\DailyRewardsPlus.class
+com\dailyrewardsplus\manager\BossBarManager.class
+com\dailyrewardsplus\util\TimeUtil.class
+com\dailyrewardsplus\listener\GUIListener.class
+com\dailyrewardsplus\manager\MessageManager.class
+com\dailyrewardsplus\commands\RewardsCommand.class
+com\dailyrewardsplus\reward\Reward.class
